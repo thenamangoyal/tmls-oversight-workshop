@@ -1,0 +1,29 @@
+{
+  "supervised": {
+    "n": 8,
+    "pass_rate": 1.0,
+    "solved": 8,
+    "mean_rounds_to_pass": 0.5
+  },
+  "unsupervised": {
+    "n": 8,
+    "pass_rate": 1.0,
+    "solved": 8,
+    "mean_rounds_to_pass": 0.5
+  },
+  "max_rounds": 3,
+  "pass_at_round": {
+    "supervised": [
+      0.5,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "unsupervised": [
+      0.5,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

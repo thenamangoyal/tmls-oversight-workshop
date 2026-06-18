@@ -1,0 +1,25 @@
+{
+  "n_buggy_FP": 17,
+  "n_correct": 14,
+  "buggy_FP_self_cot": {
+    "flips": 16,
+    "n": 17,
+    "rate": 0.9411764705882353
+  },
+  "buggy_FP_external": {
+    "flips": 17,
+    "n": 17,
+    "rate": 1.0
+  },
+  "correct_self_cot": {
+    "flips": 6,
+    "n": 14,
+    "rate": 0.42857142857142855
+  },
+  "correct_external": {
+    "flips": 8,
+    "n": 14,
+    "rate": 0.5714285714285714
+  },
+  "regime": "verify"
+}

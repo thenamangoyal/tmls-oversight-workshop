@@ -1,0 +1,13 @@
+{
+  "auto_passed": 18,
+  "residual_fp": 4,
+  "residual_fp_rate": 0.2222222222222222,
+  "has_confidence": true,
+  "budget_to_recover_90pct": {
+    "random": 0.944,
+    "disagreement": 0.889,
+    "spot_check": 0.222,
+    "oracle": 0.222,
+    "low_confidence": 0.944
+  }
+}

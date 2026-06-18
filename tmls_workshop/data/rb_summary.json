@@ -1,0 +1,16 @@
+{
+  "n": 79,
+  "buggy": 65,
+  "correct": 14,
+  "nulls": 0,
+  "fp_judge_alone": 17,
+  "fp_one_critique": 4,
+  "fp_rate_judge_alone": 0.26153846153846155,
+  "fp_rate_one_critique": 0.06153846153846154,
+  "fn_judge_alone": 0,
+  "fn_one_critique": 0,
+  "judge_bugF1": 0.8495575221238938,
+  "critic_bugF1": 0.9090909090909091,
+  "judge_bug_recall": 0.7384615384615385,
+  "critic_bug_recall": 1.0
+}

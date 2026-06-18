@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmls-oversight-workshop"
+version = "0.1.0"
+description = "Hands-on workshop: supervising a coding agent you can't fully check (TMLS 2026). Clean-room, no API key, no GPU."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.6", "seaborn>=0.12"]
+
+[tool.setuptools]
+packages = ["tmls_workshop"]
+
+[tool.setuptools.package-data]
+tmls_workshop = ["data/*.json"]
